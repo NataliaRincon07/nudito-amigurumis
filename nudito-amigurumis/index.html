@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nudito · Amigurumis tejidos a mano</title>
+  <meta name="description" content="Amigurumis tejidos a mano en Zipaquirá: muñecos, llaveros y regalos para bebés. Pedidos personalizados y envíos a toda Colombia.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       FOTOS: todas están en la carpeta img/
+       Para cambiar una foto, reemplaza el archivo por otro con
+       el MISMO nombre (osito.jpg, conejita.jpg…), o cambia aquí
+       el src="img/..." por el nombre de tu foto nueva.
+       Recuerda: nombres en minúscula, sin tildes ni espacios.
+       ========================================================= -->
+
+  <!-- ================= ENCABEZADO ================= -->
+  <header class="encabezado">
+    <div class="contenedor">
+      <a href="#inicio" class="logo">
+        <img src="img/logo.svg" alt="">
+        <span>Nudito</span>
+      </a>
+      <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="menu">
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#encargo">Por encargo</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= INICIO ================= -->
+    <section class="inicio" id="inicio">
+      <div class="contenedor">
+        <div>
+          <span class="etiqueta">Hecho a mano en Zipaquirá</span>
+          <h1>Amigurumis tejidos con <em>paciencia</em> y mucho cariño</h1>
+          <p>Muñecos, llaveros y regalos para bebés tejidos punto a punto en crochet. Elige uno del catálogo o cuéntanos tu idea y lo hacemos para ti.</p>
+          <div class="botones">
+            <a href="#catalogo" class="boton">Ver catálogo</a>
+            <a href="#encargo" class="boton boton--borde">Pedir uno personalizado</a>
+          </div>
+        </div>
+        <div class="inicio__foto">
+          <!-- FOTO PRINCIPAL (mejor vertical o cuadrada) -->
+          <img src="img/osito.jpg" alt="Osito tejido en crochet sostenido en la mano">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VENTAJAS ================= -->
+    <div class="ventajas">
+      <ul class="contenedor">
+        <li>100 % tejido a mano</li>
+        <li>Algodón suave y hipoalergénico</li>
+        <li>Envíos a toda Colombia</li>
+      </ul>
+    </div>
+
+    <!-- ================= CATÁLOGO ================= -->
+    <section id="catalogo">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <span class="etiqueta">Catálogo</span>
+          <h2>Nuestros amiguitos</h2>
+          <p>Cada pieza es única: puede variar un poquito en color o tamaño, porque está hecha a mano.</p>
+        </div>
+
+        <div class="filtros">
+          <button class="filtro activo" data-filtro="todos">Todos</button>
+          <button class="filtro" data-filtro="munecos">Muñecos</button>
+          <button class="filtro" data-filtro="bebes">Para bebés</button>
+          <button class="filtro" data-filtro="llaveros">Llaveros</button>
+        </div>
+
+        <!-- Cada <article> es un producto. Para agregar uno nuevo,
+             copia un <article> completo y cambia la foto y los textos.
+             data-categoria puede ser: munecos, bebes o llaveros -->
+        <div class="catalogo">
+          <article class="producto" data-categoria="munecos">
+            <div class="producto__imagen"><img src="img/osito.jpg" alt="Osito Canela tejido en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Osito Canela</h3>
+              <p>El clásico de la casa: suave, abrazable y del tamaño perfecto para regalar.</p>
+              <div class="producto__pie">
+                <span class="precio">$85.000<span class="medida">25 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Osito Canela">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="munecos">
+            <div class="producto__imagen"><img src="img/conejita.jpg" alt="Conejita Rosa tejida en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Conejita Rosa</h3>
+              <p>Orejas largas, vestido rosado y un moño. Puedes elegir el color del vestido.</p>
+              <div class="producto__pie">
+                <span class="precio">$90.000<span class="medida">28 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Conejita Rosa">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="bebes">
+            <div class="producto__imagen"><img src="img/pulpito.jpg" alt="Medusita Lila tejida en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Medusita Lila</h3>
+              <p>Tentáculos en espiral que a los bebés les encanta agarrar. Sin piezas pequeñas.</p>
+              <div class="producto__pie">
+                <span class="precio">$55.000<span class="medida">15 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Medusita Lila">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="bebes">
+            <div class="producto__imagen"><img src="img/ballenita.jpg" alt="Ballenita Marinera tejida en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Ballenita Marinera</h3>
+              <p>Con su gorrito de marinero. Perfecta para baby showers y cuartos de bebé.</p>
+              <div class="producto__pie">
+                <span class="precio">$65.000<span class="medida">18 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Ballenita Marinera">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="munecos">
+            <div class="producto__imagen"><img src="img/ranita.jpg" alt="Ranita Menta tejida en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Ranita Menta</h3>
+              <p>Sonriente y sentadita. Se queda quieta en la repisa, la cama o el escritorio.</p>
+              <div class="producto__pie">
+                <span class="precio">$75.000<span class="medida">20 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Ranita Menta">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="munecos">
+            <div class="producto__imagen"><img src="img/graduada.jpg" alt="Muñeca graduada tejida en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Muñeca Graduada</h3>
+              <p>El regalo perfecto para los grados. Personalizable: cabello, color de toga y diploma.</p>
+              <div class="producto__pie">
+                <span class="precio">$95.000<span class="medida">25 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Muñeca Graduada">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="llaveros">
+            <div class="producto__imagen"><img src="img/gatito_llavero.jpg" alt="Gatito negro llavero tejido en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Gatito negro llavero</h3>
+              <p>Para las llaves, la maleta o el estuche. También en versión osito o conejita.</p>
+              <div class="producto__pie">
+                <span class="precio">$25.000<span class="medida">8 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Gatito negro llavero">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="producto" data-categoria="llaveros">
+            <div class="producto__imagen"><img src="img/snoopy_llavero.jpg" alt="Perrito blanco llavero tejido en crochet" loading="lazy"></div>
+            <div class="producto__info">
+              <h3>Perrito llavero</h3>
+              <p>Blanco con orejas negras, para llevar en las llaves, el bolso o la maleta.</p>
+              <div class="producto__pie">
+                <span class="precio">$28.000<span class="medida">9 cm</span></span>
+                <button class="boton boton-pedir" data-producto="Perrito llavero">Lo quiero</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= POR ENCARGO ================= -->
+    <section class="encargo" id="encargo">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <span class="etiqueta">Por encargo</span>
+          <h2>¿Tienes una idea? La tejemos</h2>
+          <p>Tu mascota, tu personaje favorito o un muñeco con el nombre de tu bebé. Así funciona:</p>
+        </div>
+        <div class="pasos">
+          <div class="paso">
+            <h3>Cuéntanos tu idea</h3>
+            <p>Escríbenos qué quieres, para quién es y, si tienes, envíanos una foto de referencia.</p>
+          </div>
+          <div class="paso">
+            <h3>Recibe boceto y precio</h3>
+            <p>Te enviamos un boceto con colores, tamaño y valor. Se separa con el 50 %.</p>
+          </div>
+          <div class="paso">
+            <h3>Lo tejemos y enviamos</h3>
+            <p>Te mostramos fotos del avance y lo enviamos bien empacado, listo para regalar.</p>
+          </div>
+        </div>
+        <p class="nota">Tiempo de elaboración: <strong>1 a 2 semanas</strong>, según el tamaño y el detalle.</p>
+      </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section class="contacto" id="contacto">
+      <div class="contenedor">
+        <div class="contacto__texto">
+          <span class="etiqueta">Contacto</span>
+          <h2>Hagamos tu amigurumi</h2>
+          <p>Escríbenos y te respondemos en menos de un día. También hacemos pedidos para recordatorios y eventos.</p>
+          <ul class="datos">
+            <li><span>📍</span> Zipaquirá, Cundinamarca</li>
+            <li><span>✉️</span> hola@nudito.co</li>
+            <li><span>📷</span> @nudito.amigurumis</li>
+          </ul>
+        </div>
+
+        <!-- Formulario de demostración: no envía datos.
+             Para que funcione de verdad, conéctalo a Web3Forms
+             como el formulario de TECHAGORA. -->
+        <form class="formulario" id="formulario">
+          <label>Tu nombre
+            <input type="text" name="nombre" required>
+          </label>
+          <label>Tu correo
+            <input type="email" name="correo" required>
+          </label>
+          <label>¿Qué te gustaría?
+            <select name="tipo" id="tipo">
+              <option>Un amigurumi del catálogo</option>
+              <option>Un amigurumi personalizado</option>
+              <option>Recordatorios para un evento</option>
+            </select>
+          </label>
+          <label>Cuéntanos un poco más
+            <textarea name="mensaje" placeholder="Colores, tamaño, para quién es…"></textarea>
+          </label>
+          <button type="submit" class="boton">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__marca">
+        <img src="img/logo.svg" alt="">
+        <p>© <span id="anio"></span> Nudito · Amigurumis tejidos a mano</p>
+      </div>
+
+      <!-- Firma de TECHAGORA: lleva a tu portafolio -->
+      <a class="pie__credito" href="https://nataliarincon07.github.io/techagora/" target="_blank" rel="noopener">
+        <span class="pie__icono"><img src="img/techagora-icono.svg" alt="TECHAGORA"></span>
+        <span class="pie__texto">
+          <small>Proyecto demostrativo · Diseñado y desarrollado por</small>
+          <strong>TECHAGORA · Natalia Rincón</strong>
+        </span>
+        <span class="pie__flecha">→</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Aviso que aparece al pedir o enviar -->
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
